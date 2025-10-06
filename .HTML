@@ -1,0 +1,99 @@
+https://github.com/amberjdeluca99-afk/POKE-MART-TCG.git
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POKE MART TCG</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+    header {
+      background-color: #ffcb05;
+      color: #2a75bb;
+      padding: 30px;
+      text-align: center;
+    }
+    nav {
+      background-color: #2a75bb;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      padding: 20px;
+      width: calc(33% - 40px);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    button {
+      background-color: #2a75bb;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: #1e5fa3;
+    }
+    footer {
+      background-color: #2a75bb;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>POKE MART TCG</h1>
+    <p>Your trusted source for Pokémon and collectible trading cards</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>POKE MART TCG is a UK-based store specializing in Pokémon TCG and other collectible cards. Whether you're a seasoned collector or just starting out, we offer rare finds, booster packs, and expert advice.</p>
+  </section>
+
+  <section id="shop">
+    <h2>Featured Cards</h2>
+    <div class="products">
+      <div class="card">
+        <h3>Charizard VMAX</h3>
+        <p>Ultra Rare – £89.99</p>
+        <button onclick="addToCart('Charizard VMAX', 89.99)">Add to Cart</button>
+      </div>
+      <div class="card">
+        <h3>Pikachu Promo</h3>
+        <p>Limited Edition – £24.99</p>
+        <button onclick="addToCart('Pikachu Promo', 24.99)">Add to Cart</button>
+      </div>
+      <div class="card">
